@@ -1,4 +1,4 @@
-# 7-Zip Static Build for Linux
+**Last Updated: 2023-12-10**
 
 7-Zip is an incredibly popular application for managing lots of archive formats. Until the middle of 2021, Linux was only supported through an unofficial fork. Once Linux support was announced people started trying to get it integrated into Linux distributions. 
 
