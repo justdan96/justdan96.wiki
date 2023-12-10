@@ -1,5 +1,3 @@
-# WinuxUtils
-
 **Last Updated: 2023-12-10**
 
 ## Context
