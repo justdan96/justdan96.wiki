@@ -12,7 +12,7 @@ I found a cross-platform library called FoxSDK that claimed to have full UDF 2.5
 
 In May of 2023 I had another look at FoxSDK but saw two things. It had been renamed to IsoSDK and now the website was offline. I emailed the developer, Ingo, and he told me that since he started a new job he closed down the project. When I asked about open-sourcing IsoSDK he said his old business partner wanted 2300 Euros to make the project open source.
 
-As neither of us had that sort of money down the back of the sofa we decided to leave it, Ingo mentioned trying again next year and I didn't want to push the issue too hard. Nevertheless a fully open source library would be fantastic if it could happen. I can see that Ingo has [created a new website for IsoSDK on GitHub](https://github.com/ognif/isosdk), so perhaps the project isn't completely dead?
+As neither of us had that sort of money down the back of the sofa we decided to leave it, Ingo mentioned trying again next year and I didn't want to push the issue too hard. Nevertheless a fully open source library would be fantastic if it could happen. I can see that Ingo has [created a new website for IsoSDK on GitHub](https://ognif.github.io/isosdk), with an [associated GitHub repository](https://github.com/ognif/isosdk), so perhaps the project isn't completely dead?
 
 # DiskButler
 
