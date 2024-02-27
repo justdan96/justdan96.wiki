@@ -1,0 +1,81 @@
+# Colour Blind Safe Colour Palettes
+
+The following are a collection of colour palettes intended to be used by developers to help them choose theme colours that are distinguishable for colour blind users. Generally they will also make themes easier to read for all users. Please note that even though these palettes have been specifically designed for excellent legibility the designer still needs to check the contrast ratios between colours and use tools to check themes for suitability with different sorts of colour blindness.
+
+## Okabe-Ito Palette
+
+[Source](https://jfly.uni-koeln.de/color/#pallet)
+
+| Colour | Colour Name   | RGB           | Hex Code       |
+| ------ | ------------- | ------------- | ---------------|
+| ![#0072b2](https://placehold.co/60x15/0072b2/0072b2.png) | Blue | `0, 114, 178` | `#0072b2`
+| ![#56b4e9](https://placehold.co/60x15/56b4e9/56b4e9.png) | Light Blue | `86, 180, 233` | `#56b4e9`
+| ![#cc79a7](https://placehold.co/60x15/cc79a7/cc79a7.png) | Purple | `204, 121, 167` | `#cc79a7`
+| ![#009e73](https://placehold.co/60x15/009e73/009e73.png) | Green | `0, 158, 115` | `#009e73`
+| ![#d55e00](https://placehold.co/60x15/d55e00/d55e00.png) | Red | `213, 94, 0` | `#d55e00`
+| ![#e69f00](https://placehold.co/60x15/e69f00/e69f00.png) | Orange | `230, 159, 0` | `#e69f00`
+| ![#f0e542](https://placehold.co/60x15/f0e542/f0e542.png) | Yellow | `240, 228, 66` | `#f0e542`
+
+## Muth Palette
+
+[Source](https://blog.datawrapper.de/colorblindness-part2/)
+
+| Colour | Colour Name   | RGB           | Hex Code       |
+| ------ | ------------- | ------------- | ---------------|
+| ![#193cbc](https://placehold.co/60x15/193cbc/193cbc.png) | Blue | `25, 60, 188` | `#193cbc`
+| ![#51a5db](https://placehold.co/60x15/51a5db/51a5db.png) | Light Blue | `81, 165, 219` | `#51a5db`
+| ![#bc6396](https://placehold.co/60x15/bc6396/bc6396.png) | Purple | `188, 99, 150` | `#bc6396`
+| ![#1c8f61](https://placehold.co/60x15/1c8f61/1c8f61.png) | Green | `28, 143, 97` | `#1c8f61`
+| ![#c44b24](https://placehold.co/60x15/c44b24/c44b24.png) | Red | `196, 75, 36` | `#c44b24`
+| ![#dd8d2b](https://placehold.co/60x15/dd8d2b/dd8d2b.png) | Orange | `221, 141, 43` | `#dd8d2b`
+| ![#ede143](https://placehold.co/60x15/ede143/ede143.png) | Yellow | `237, 225, 67` | `#ede143`
+
+## ONS-AF (Categorical) Palette
+
+[Source](https://analysisfunction.civilservice.gov.uk/policy-store/codes-for-accessible-colours/)
+
+| Colour | Colour Name   | RGB           | Hex Code       |
+| ------ | ------------- | ------------- | ---------------|
+| ![#12436d](https://placehold.co/60x15/12436d/12436d.png) | Dark Blue | `18, 67, 109` | `#12436d`
+| ![#28a197](https://placehold.co/60x15/28a197/28a197.png) | Turqoise | `40, 161, 151` | `#28a197`
+| ![#801650](https://placehold.co/60x15/801650/801650.png) | Dark Pink | `128, 22, 80` | `#801650`
+| ![#f46a25](https://placehold.co/60x15/f46a25/f46a25.png) | Orange | `244, 106, 37` | `#f46a25`
+| ![#3d3d3d](https://placehold.co/60x15/3d3d3d/3d3d3d.png) | Dark Grey | `61, 61, 61` | `#3d3d3d`
+| ![#a285d1](https://placehold.co/60x15/a285d1/a285d1.png) | Light Purple | `162, 133, 209` | `#a285d1`
+
+## ONS-AF (Sequential) Palette
+
+[Source](https://analysisfunction.civilservice.gov.uk/policy-store/codes-for-accessible-colours/)
+
+| Colour | Colour Name   | RGB           | Hex Code       |
+| ------ | ------------- | ------------- | ---------------|
+| ![#12436d](https://placehold.co/60x15/12436d/12436d.png) | Dark Blue | `18, 67, 109` | `#12436d`
+| ![#2073bc](https://placehold.co/60x15/2073bc/2073bc.png) | Mid Blue | `32, 115, 188` | `#2073bc`
+| ![#6bace6](https://placehold.co/60x15/6bace6/6bace6.png) | Light Blue | `107, 172, 230` | `#6bace6`
+
+## Tol (Bright) Palette
+
+[Source](https://personal.sron.nl/~pault/#sec:qualitative)
+
+| Colour | Colour Name   | RGB           | Hex Code       |
+| ------ | ------------- | ------------- | ---------------|
+| ![#4477aa](https://placehold.co/60x15/4477aa/4477aa.png) | Blue | `68, 119, 170` | `#4477aa`
+| ![#66ccee](https://placehold.co/60x15/66ccee/66ccee.png) | Cyan | `102, 204, 238` | `#66ccee`
+| ![#228833](https://placehold.co/60x15/228833/228833.png) | Green | `34, 136, 51` | `#228833`
+| ![#ccbb44](https://placehold.co/60x15/ccbb44/ccbb44.png) | Yellow | `204, 187, 68` | `#ccbb44`
+| ![#ee6677](https://placehold.co/60x15/ee6677/ee6677.png) | Red | `238, 102, 119` | `#ee6677`
+| ![#aa3377](https://placehold.co/60x15/aa3377/aa3377.png) | Purple | `170, 51, 119` | `#aa3377`
+| ![#bbbbbb](https://placehold.co/60x15/bbbbbb/bbbbbb.png) | Grey | `187, 187, 187` | `#bbbbbb`
+
+
+## Tol (High Contrast) Palette
+
+[Source](https://personal.sron.nl/~pault/#sec:qualitative)
+
+| Colour | Colour Name   | RGB           | Hex Code       |
+| ------ | ------------- | ------------- | ---------------|
+| ![#ffffff](https://placehold.co/60x15/ffffff/ffffff.png) | White | `255, 255, 255` | `#ffffff`
+| ![#ddaa33](https://placehold.co/60x15/ddaa33/ddaa33.png) | Yellow | `221, 170, 51` | `#ddaa33`
+| ![#bb5566](https://placehold.co/60x15/bb5566/bb5566.png) | Red | `187, 85, 102` | `#bb5566`
+| ![#004488](https://placehold.co/60x15/004488/004488.png) | Blue | `0, 68, 136` | `#004488`
+| ![#000000](https://placehold.co/60x15/000000/000000.png) | Black | `0, 0, 0` | `#000000`
