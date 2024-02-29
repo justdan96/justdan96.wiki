@@ -2,7 +2,13 @@
 
 The following are a collection of colour palettes intended to be used by developers to help them choose theme colours that are distinguishable for colour blind users. Generally they will also make themes easier to read for all users. Please note that even though these palettes have been specifically designed for excellent legibility the designer still needs to check the contrast ratios between colours and use tools to check themes for suitability with different sorts of colour blindness. The best suggestion would be to check how the theme looks in greyscale, and ensure that no data is lost when doing that.
 
-# Okabe-Ito Palette
+# General Palettes
+
+Just use this [Viridis Color Palette Generator](https://waldyrious.net/viridis-palette-generator/). It will always create a palette with good colour distinction, great contrast and can be used with as many categories as you want.
+
+# Categorical Palettes
+
+## Okabe-Ito Palette
 
 [Source](https://jfly.uni-koeln.de/color/#pallet)
 
@@ -16,7 +22,7 @@ The following are a collection of colour palettes intended to be used by develop
 | ![#e69f00](https://placehold.co/60x15/e69f00/e69f00.png) | Orange | `230, 159, 0` | `#e69f00`
 | ![#f0e542](https://placehold.co/60x15/f0e542/f0e542.png) | Yellow | `240, 228, 66` | `#f0e542`
 
-# Muth Palette
+## Muth Palette
 
 [Source](https://blog.datawrapper.de/colorblindness-part2/)
 
@@ -30,7 +36,7 @@ The following are a collection of colour palettes intended to be used by develop
 | ![#dd8d2b](https://placehold.co/60x15/dd8d2b/dd8d2b.png) | Orange | `221, 141, 43` | `#dd8d2b`
 | ![#ede143](https://placehold.co/60x15/ede143/ede143.png) | Yellow | `237, 225, 67` | `#ede143`
 
-# ONS-AF (Categorical) Palette
+## ONS-AF (Categorical) Palette
 
 [Source](https://analysisfunction.civilservice.gov.uk/policy-store/codes-for-accessible-colours/)
 
@@ -43,17 +49,7 @@ The following are a collection of colour palettes intended to be used by develop
 | ![#3d3d3d](https://placehold.co/60x15/3d3d3d/3d3d3d.png) | Dark Grey | `61, 61, 61` | `#3d3d3d`
 | ![#a285d1](https://placehold.co/60x15/a285d1/a285d1.png) | Light Purple | `162, 133, 209` | `#a285d1`
 
-# ONS-AF (Sequential) Palette
-
-[Source](https://analysisfunction.civilservice.gov.uk/policy-store/codes-for-accessible-colours/)
-
-| Colour | Colour Name   | RGB           | Hex Code       |
-| ------ | ------------- | ------------- | ---------------|
-| ![#12436d](https://placehold.co/60x15/12436d/12436d.png) | Dark Blue | `18, 67, 109` | `#12436d`
-| ![#2073bc](https://placehold.co/60x15/2073bc/2073bc.png) | Mid Blue | `32, 115, 188` | `#2073bc`
-| ![#6bace6](https://placehold.co/60x15/6bace6/6bace6.png) | Light Blue | `107, 172, 230` | `#6bace6`
-
-# Tol (Bright) Palette
+## Tol (Bright) Palette
 
 [Source](https://personal.sron.nl/~pault/#sec:qualitative)
 
@@ -68,7 +64,7 @@ The following are a collection of colour palettes intended to be used by develop
 | ![#bbbbbb](https://placehold.co/60x15/bbbbbb/bbbbbb.png) | Grey | `187, 187, 187` | `#bbbbbb`
 
 
-# Tol (High Contrast) Palette
+## Tol (High Contrast) Palette
 
 [Source](https://personal.sron.nl/~pault/#sec:qualitative)
 
@@ -79,3 +75,15 @@ The following are a collection of colour palettes intended to be used by develop
 | ![#bb5566](https://placehold.co/60x15/bb5566/bb5566.png) | Red | `187, 85, 102` | `#bb5566`
 | ![#004488](https://placehold.co/60x15/004488/004488.png) | Blue | `0, 68, 136` | `#004488`
 | ![#000000](https://placehold.co/60x15/000000/000000.png) | Black | `0, 0, 0` | `#000000`
+
+# Sequential Palettes
+
+## ONS-AF (Sequential) Palette
+
+[Source](https://analysisfunction.civilservice.gov.uk/policy-store/codes-for-accessible-colours/)
+
+| Colour | Colour Name   | RGB           | Hex Code       |
+| ------ | ------------- | ------------- | ---------------|
+| ![#12436d](https://placehold.co/60x15/12436d/12436d.png) | Dark Blue | `18, 67, 109` | `#12436d`
+| ![#2073bc](https://placehold.co/60x15/2073bc/2073bc.png) | Mid Blue | `32, 115, 188` | `#2073bc`
+| ![#6bace6](https://placehold.co/60x15/6bace6/6bace6.png) | Light Blue | `107, 172, 230` | `#6bace6`
