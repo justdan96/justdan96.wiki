@@ -87,3 +87,18 @@ Just use this [Viridis Color Palette Generator](https://waldyrious.net/viridis-p
 | ![#12436d](https://placehold.co/60x15/12436d/12436d.png) | Dark Blue | `18, 67, 109` | `#12436d`
 | ![#2073bc](https://placehold.co/60x15/2073bc/2073bc.png) | Mid Blue | `32, 115, 188` | `#2073bc`
 | ![#6bace6](https://placehold.co/60x15/6bace6/6bace6.png) | Light Blue | `107, 172, 230` | `#6bace6`
+
+## Tol (YlOrBr) Palette
+
+
+| Colour | Colour Name   | RGB           | Hex Code       |
+| ------ | ------------- | ------------- | ---------------|
+| ![#ffffe5](https://placehold.co/60x15/ffffe5/ffffe5.png) | Very Pale Yellow | `255, 255, 229` | `#ffffe5`
+| ![#fff7bc](https://placehold.co/60x15/fff7bc/fff7bc.png) | Pale Yellow | `255, 247, 188` | `#fff7bc`
+| ![#fee391](https://placehold.co/60x15/fee391/fee391.png) | Very Pale Orange | `254, 227, 145` | `#fee391`
+| ![#fec44f](https://placehold.co/60x15/fec44f/fec44f.png) | Pale Orange | `254, 196, 79` | `#fec44f`
+| ![#fb9a29](https://placehold.co/60x15/fb9a29/fb9a29.png) | Orange | `251, 154, 41` | `#fb9a29`
+| ![#ec7014](https://placehold.co/60x15/ec7014/ec7014.png) | Dark Orange | `236, 112, 20` | `#ec7014`
+| ![#cc4c02](https://placehold.co/60x15/cc4c02/cc4c02.png) | Very Dark Orange | `204, 76, 2` | `#cc4c02`
+| ![#993404](https://placehold.co/60x15/993404/993404.png) | Mid Brown | `153, 52, 4` | `#993404`
+| ![#662506](https://placehold.co/60x15/662506/662506.png) | Dark Brown | `102, 37, 6` | `#662506`
