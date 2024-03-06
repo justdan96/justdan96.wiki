@@ -103,3 +103,24 @@ Just use this [Viridis Color Palette Generator](https://waldyrious.net/viridis-p
 | ![#cc4c02](https://placehold.co/60x15/cc4c02/cc4c02.png) | Very Dark Orange | `204, 76, 2` | `#cc4c02`
 | ![#993404](https://placehold.co/60x15/993404/993404.png) | Mid Brown | `153, 52, 4` | `#993404`
 | ![#662506](https://placehold.co/60x15/662506/662506.png) | Dark Brown | `102, 37, 6` | `#662506`
+
+## Tol (Smooth Rainbow) Palette
+
+[Source](https://personal.sron.nl/~pault/#sec:sequential)
+
+| Colour | Colour Name   | RGB           | Hex Code       |
+| ------ | ------------- | ------------- | ---------------|
+| ![#e8ecfb](https://placehold.co/60x15/e8ecfb/e8ecfb.png) | N/A | `232, 236, 251` | `#e8ecfb`
+| ![#ddd8ef](https://placehold.co/60x15/ddd8ef/ddd8ef.png) | N/A | `221, 216, 239` | `#ddd8ef`
+| ![#d1c1e1](https://placehold.co/60x15/d1c1e1/d1c1e1.png) | N/A | `209, 193, 225` | `#d1c1e1`
+| ![#c3a8d1](https://placehold.co/60x15/c3a8d1/c3a8d1.png) | N/A | `195, 168, 209` | `#c3a8d1`
+| ![#b58fc2](https://placehold.co/60x15/b58fc2/b58fc2.png) | N/A | `181, 143, 194` | `#b58fc2`
+| ![#a778b4](https://placehold.co/60x15/a778b4/a778b4.png) | N/A | `167, 120, 180` | `#a778b4`
+| ![#9b62a7](https://placehold.co/60x15/9b62a7/9b62a7.png) | N/A | `155, 98, 167`  | `#9b62a7`
+| ![#8c4e99](https://placehold.co/60x15/8c4e99/8c4e99.png) | N/A | `140, 78, 153`  | `#8c4e99`
+| ![#6f4c9b](https://placehold.co/60x15/6f4c9b/6f4c9b.png) | N/A | `111, 76, 155`  | `#6f4c9b`
+| ![#6059a9](https://placehold.co/60x15/6059a9/6059a9.png) | N/A | `96, 89, 169`   | `#6059a9`
+| ![#5568b8](https://placehold.co/60x15/5568b8/5568b8.png) | N/A | `85, 104, 184`  | `#5568b8`
+| ![#4e79c5](https://placehold.co/60x15/4e79c5/4e79c5.png) | N/A | `78, 121, 197`  | `#4e79c5`
+| ![#4e96bc](https://placehold.co/60x15/4e96bc/4e96bc.png) | N/A | `77, 138, 198`  | `#4e96bc`
+| ![#4e96bc](https://placehold.co/60x15/4e96bc/4e96bc.png) | N/A | `78, 150, 188`  | `#4e96bc`
