@@ -90,6 +90,7 @@ Just use this [Viridis Color Palette Generator](https://waldyrious.net/viridis-p
 
 ## Tol (YlOrBr) Palette
 
+[Source](https://personal.sron.nl/~pault/#sec:sequential)
 
 | Colour | Colour Name   | RGB           | Hex Code       |
 | ------ | ------------- | ------------- | ---------------|
