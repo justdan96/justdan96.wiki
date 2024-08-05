@@ -2,9 +2,11 @@
 
 The following are a collection of colour palettes intended to be used by developers to help them choose theme colours that are distinguishable for colour blind users. Generally they will also make themes easier to read for all users. Please note that even though these palettes have been specifically designed for excellent legibility the designer still needs to check the contrast ratios between colours and use tools to check themes for suitability with different sorts of colour blindness. The best suggestion would be to check how the theme looks in greyscale, and ensure that no data is lost when doing that.
 
-# General Palettes
+# General Tools
 
-Just use this [Viridis Color Palette Generator](https://waldyrious.net/viridis-palette-generator/). It will always create a palette with good colour distinction, great contrast and can be used with as many categories as you want.
+I have created a tool called the [Fabio Crameri Palette Generator](https://justdan96.github.io/fabio-crameri-palette-generator/). It comes with a bunch of different palettes for different uses and is now my go-to when trying to find CVD-friendly colour combinations.
+
+There is also this [Viridis Color Palette Generator](https://waldyrious.net/viridis-palette-generator/). The palettes here are only for categorical charts, so bear that in mind.
 
 # Categorical Palettes
 
